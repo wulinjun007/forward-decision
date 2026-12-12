@@ -1,5 +1,7 @@
 # 远见 Pathwise
 
+[在线打开](https://wulinjun007.github.io/forward-decision/pathwise/) · [验收记录](QA.md) · [线上核验](deployment.json)
+
 中文职业、城市与副业条件决策工作台。Apple风格的独立静态网站；没有Apple关联，未使用其商标、产品图片或专有字体文件。
 
 ## 使用

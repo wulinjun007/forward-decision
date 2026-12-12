@@ -89,6 +89,17 @@
 
 新仓库创建被GitHub限流拒绝：`You have created too many repositories, too quickly`。没有重复创建或修改账号权限。改用同主题现有仓库 `wulinjun007/forward-decision` 的全新 `pathwise/` 子目录；现有Pages配置为main根目录、legacy构建。只新增本站文件，不覆盖原站首页、样式、数据、图标或配置。
 
-计划入口：https://wulinjun007.github.io/forward-decision/pathwise/ 。是否实际上线以最终匿名请求和文件摘要核验为准。
+上线入口：https://wulinjun007.github.io/forward-decision/pathwise/ 。最终匿名请求与浏览器检查已通过，详见下方记录。
 
 额外5项已通过：副业回款/工时冲突提示、界面输入负净回款、上限反算计搬迁与押金、公开单文件直接打开、私人离线单文件直接打开。私人离线文件留在发布目录外。
+
+
+## 最终线上核验：通过
+
+- GitHub Pages构建状态 `built`，应用提交 `740967c7d77b5dc4e076f5d38ea274b3ffd33e5b`。
+- 19项线上检查通过：10页面、1000条选择与编号跳转、43项资源、390宽、无JS错误，以及HTML/两份JSON的匿名HTTP200和摘要一致。
+- 公开HTML SHA-256：`9033586f7a7d890b3d4c8c077830d30e9b0f81e8dc3b4f5bb7d86a099a287aa7`。
+- 原站首页匿名请求摘要与发布前一致，未覆盖原站。提交变更仅限新增`pathwise/`。
+- 用户Google Chrome实际打开了公开网址，读到“远见 Pathwise · 把选择看清楚”、全部导航及默认空白方案；没有向浏览器导入私人资料。
+- 本地83项、线上19项与独立视觉审读分别记录，不将其称为真实用户验收或完整无障碍认证。
+- 详细线上记录见 [deployment.json](deployment.json)。本轮新增费用0元；Token用量未知。

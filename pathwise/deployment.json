@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-13",
+  "url": "https://wulinjun007.github.io/forward-decision/pathwise/",
+  "repository": "https://github.com/wulinjun007/forward-decision/tree/main/pathwise",
+  "applicationCommit": "740967c7d77b5dc4e076f5d38ea274b3ffd33e5b",
+  "browser": "isolated headless Chrome; anonymous public requests",
+  "checks": [
+    {
+      "id": "live-index.html",
+      "status": 200,
+      "sha256": "9033586f7a7d890b3d4c8c077830d30e9b0f81e8dc3b4f5bb7d86a099a287aa7",
+      "matchesLocal": true
+    },
+    {
+      "id": "live-research.json",
+      "status": 200,
+      "sha256": "badf9b4c6cfc6816d70e6c0b37453516d96a51971e760f438aee4566fdc7531d",
+      "matchesLocal": true
+    },
+    {
+      "id": "live-content.json",
+      "status": 200,
+      "sha256": "9aec8c7b63d25559cfcbe21116b35062da49cab85261039d34777fc6dbde0d15",
+      "matchesLocal": true
+    },
+    {
+      "id": "live-default-private-free",
+      "passed": true
+    },
+    {
+      "id": "live-page-overview",
+      "passed": true
+    },
+    {
+      "id": "live-page-offer",
+      "passed": true
+    },
+    {
+      "id": "live-page-cities",
+      "passed": true
+    },
+    {
+      "id": "live-page-routes",
+      "passed": true
+    },
+    {
+      "id": "live-page-capabilities",
+      "passed": true
+    },
+    {
+      "id": "live-page-business",
+      "passed": true
+    },
+    {
+      "id": "live-page-plan",
+      "passed": true
+    },
+    {
+      "id": "live-page-ceiling",
+      "passed": true
+    },
+    {
+      "id": "live-page-library",
+      "passed": true
+    },
+    {
+      "id": "live-page-method",
+      "passed": true
+    },
+    {
+      "id": "live-1000-select-jump",
+      "passed": true
+    },
+    {
+      "id": "live-resource43",
+      "passed": true
+    },
+    {
+      "id": "live-mobile390",
+      "passed": true
+    },
+    {
+      "id": "live-js-errors",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "existing-root-unchanged",
+      "passed": true,
+      "status": 200,
+      "sha256": "fe7d4f88a4dfc931f09aa5b8a34aca4bff56cafdfa9c2f4edb86d7be19dbbbee"
+    }
+  ],
+  "errors": [],
+  "userChrome": "CUA实际打开公开网址并读取页面标题、导航和首屏；未导入私人方案。"
+}
