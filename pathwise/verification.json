@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-13",
+  "browser": "headless Google Chrome isolated test context; no user login",
+  "checks": [
+    {
+      "id": "public-blank-default",
+      "passed": true,
+      "detail": "默认不载入私人数据"
+    },
+    {
+      "id": "annual-net",
+      "passed": true,
+      "detail": {
+        "gross": 360000,
+        "contribution": 60000,
+        "tax": 31080,
+        "net": 268920
+      }
+    },
+    {
+      "id": "annual-saved",
+      "passed": true,
+      "detail": 103320
+    },
+    {
+      "id": "required-income",
+      "passed": true,
+      "detail": 465600
+    },
+    {
+      "id": "cash-target-vs-saving",
+      "passed": true,
+      "detail": "年净存30万，三年现金91.5万"
+    },
+    {
+      "id": "negative-business",
+      "passed": true,
+      "detail": -12000
+    },
+    {
+      "id": "unknown-hours",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "pure-deduction",
+      "passed": true,
+      "detail": 273720
+    },
+    {
+      "id": "route-count-unique",
+      "passed": true,
+      "detail": {
+        "count": 1000,
+        "unique": 1000,
+        "scores": true
+      }
+    },
+    {
+      "id": "unique-ids-overview",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-overview",
+      "passed": true,
+      "detail": "远见 Pathwise · 把选择看清楚"
+    },
+    {
+      "id": "desktop-no-overflow-overview",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-offer",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-offer",
+      "passed": true,
+      "detail": "远见 Pathwise · 报价与现金"
+    },
+    {
+      "id": "desktop-no-overflow-offer",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-cities",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-cities",
+      "passed": true,
+      "detail": "远见 Pathwise · 城市与返城"
+    },
+    {
+      "id": "desktop-no-overflow-cities",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-routes",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-routes",
+      "passed": true,
+      "detail": "远见 Pathwise · 1000条条件轨迹"
+    },
+    {
+      "id": "desktop-no-overflow-routes",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-capabilities",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-capabilities",
+      "passed": true,
+      "detail": "远见 Pathwise · 能力证据"
+    },
+    {
+      "id": "desktop-no-overflow-capabilities",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-business",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-business",
+      "passed": true,
+      "detail": "远见 Pathwise · 副业验证"
+    },
+    {
+      "id": "desktop-no-overflow-business",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-plan",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-plan",
+      "passed": true,
+      "detail": "远见 Pathwise · 90天行动"
+    },
+    {
+      "id": "desktop-no-overflow-plan",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-ceiling",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-ceiling",
+      "passed": true,
+      "detail": "远见 Pathwise · 上限与权益"
+    },
+    {
+      "id": "desktop-no-overflow-ceiling",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-library",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-library",
+      "passed": true,
+      "detail": "远见 Pathwise · 全球资源"
+    },
+    {
+      "id": "desktop-no-overflow-library",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "unique-ids-method",
+      "passed": true,
+      "detail": "元素ID唯一"
+    },
+    {
+      "id": "desktop-method",
+      "passed": true,
+      "detail": "远见 Pathwise · 来源与方法"
+    },
+    {
+      "id": "desktop-no-overflow-method",
+      "passed": true,
+      "detail": {
+        "scroll": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "id": "blank-not-zero",
+      "passed": true,
+      "detail": "空白收入不当0"
+    },
+    {
+      "id": "input-recalculates",
+      "passed": true,
+      "detail": "工资变化，结果同步"
+    },
+    {
+      "id": "route-list-no-pagination",
+      "passed": true,
+      "detail": 1000
+    },
+    {
+      "id": "left-select-right-detail",
+      "passed": true,
+      "detail": "左选右显"
+    },
+    {
+      "id": "route-empty-state",
+      "passed": true,
+      "detail": "无结果有说明"
+    },
+    {
+      "id": "sort-direction",
+      "passed": true,
+      "detail": "五种排序方向控制"
+    },
+    {
+      "id": "sort-option",
+      "passed": true,
+      "detail": "option"
+    },
+    {
+      "id": "sort-wealth",
+      "passed": true,
+      "detail": "wealth"
+    },
+    {
+      "id": "sort-stability",
+      "passed": true,
+      "detail": "stability"
+    },
+    {
+      "id": "sort-freedom",
+      "passed": true,
+      "detail": "freedom"
+    },
+    {
+      "id": "sort-fit",
+      "passed": true,
+      "detail": "fit"
+    },
+    {
+      "id": "route-jump-1000",
+      "passed": true,
+      "detail": "按编号跳转"
+    },
+    {
+      "id": "route-next",
+      "passed": true,
+      "detail": "按当前排序移动"
+    },
+    {
+      "id": "route-export",
+      "passed": true,
+      "detail": "导出完整1000条"
+    },
+    {
+      "id": "city-count",
+      "passed": true,
+      "detail": "七城"
+    },
+    {
+      "id": "city-input",
+      "passed": true,
+      "detail": "独立城市输入"
+    },
+    {
+      "id": "capability-six",
+      "passed": true,
+      "detail": "六能力"
+    },
+    {
+      "id": "side-eight",
+      "passed": true,
+      "detail": "八副业"
+    },
+    {
+      "id": "task-persistence",
+      "passed": true,
+      "detail": "进度保存读回"
+    },
+    {
+      "id": "equity-no-sale",
+      "passed": true,
+      "detail": "出售比例0，净额0"
+    },
+    {
+      "id": "resources-count",
+      "passed": true,
+      "detail": "20个榜单项目＋15一手资源＋8行业项目"
+    },
+    {
+      "id": "repo-filter",
+      "passed": true,
+      "detail": "GitHub20"
+    },
+    {
+      "id": "primary-filter",
+      "passed": true,
+      "detail": "全球15＋行业8"
+    },
+    {
+      "id": "resource-search",
+      "passed": true,
+      "detail": "ROS搜索"
+    },
+    {
+      "id": "profile-save-read",
+      "passed": true,
+      "detail": "主动保存后读回"
+    },
+    {
+      "id": "profile-reset-scoped",
+      "passed": true,
+      "detail": "清除仅本工具配置"
+    },
+    {
+      "id": "profile-import",
+      "passed": true,
+      "detail": "本地JSON导入"
+    },
+    {
+      "id": "mobile-no-overflow-overview",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-offer",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-cities",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-routes",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-capabilities",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-business",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-plan",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-ceiling",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-library",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "mobile-no-overflow-method",
+      "passed": true,
+      "detail": {
+        "scroll": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "reduced-motion",
+      "passed": true,
+      "detail": "尊重减少动态效果"
+    },
+    {
+      "id": "runtime-errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "id": "side-time-conflict-visible",
+      "passed": true
+    },
+    {
+      "id": "negative-side-input-ui",
+      "passed": true
+    },
+    {
+      "id": "ceiling-includes-move-and-deposit",
+      "passed": true
+    },
+    {
+      "id": "public-standalone-file",
+      "passed": true
+    },
+    {
+      "id": "private-standalone-file",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "local automated browser verification; publication verified separately"
+}

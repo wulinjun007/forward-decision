@@ -1,0 +1,4 @@
+.DS_Store
+*private-profile*
+*.local.json
+_private/

@@ -1,0 +1,883 @@
+{
+  "benchmark": {
+    "date": "2026-12-13",
+    "query": "topic:personal-finance archived:false",
+    "ranking": "GitHub Search Repositories API；sort=stars，order=desc，per_page=20；按API返回次序记录，Star只表示该查询下的受欢迎程度，不是质量、适配度、收益或个人成功率。",
+    "searchUrl": "https://github.com/search?q=topic%3Apersonal-finance+archived%3Afalse&type=repositories&s=stars&o=desc",
+    "apiUrl": "https://api.github.com/search/repositories?sort=stars&order=desc&per_page=20&q=topic%3Apersonal-finance%20archived%3Afalse",
+    "totalCount": 9326,
+    "repositories": [
+      {
+        "rank": 1,
+        "name": "actualbudget/actual",
+        "url": "https://github.com/actualbudget/actual",
+        "stars": 30831,
+        "description": "A local-first personal finance app",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "高：本地优先预算、已拥有资金的分配、可编辑预算。",
+        "boundary": "不移植银行同步、付费托管或整套记账后端；不能用预算工具预测个人成功。",
+        "reviewDepth": "README与官方说明",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 2,
+        "name": "firefly-iii/firefly-iii",
+        "url": "https://github.com/firefly-iii/firefly-iii",
+        "stars": 25466,
+        "description": "Firefly III: a personal finances manager",
+        "license": "AGPL-3.0",
+        "licenseName": "GNU Affero General Public License v3.0",
+        "licenseUrl": "https://api.github.com/licenses/agpl-3.0",
+        "applicability": "高：收入/支出/转账分类、周期支出、目标与财务报告。",
+        "boundary": "自托管产品并非本次静态站；不把开源许可证或Star数当财务建议背书。",
+        "reviewDepth": "README与官方说明",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 3,
+        "name": "ghostfolio/ghostfolio",
+        "url": "https://github.com/ghostfolio/ghostfolio",
+        "stars": 9861,
+        "description": "Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍",
+        "license": "AGPL-3.0",
+        "licenseName": "GNU Affero General Public License v3.0",
+        "licenseUrl": "https://api.github.com/licenses/agpl-3.0",
+        "applicability": "高：资产分类、明确时间窗口、交易与组合信息的层次。",
+        "boundary": "投资组合估值与回报不等于现金；本任务不引入行情、交易或默认投资收益。",
+        "reviewDepth": "README与官方说明",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 4,
+        "name": "mayswind/ezbookkeeping",
+        "url": "https://github.com/mayswind/ezbookkeeping",
+        "stars": 6257,
+        "description": "ezBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "中：自托管个人财务的分类与简洁操作候选。",
+        "boundary": "仅按公开元数据初筛，未安装或验收；不能声称其同步、AI或计算流程已在本项目接入。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 5,
+        "name": "Volmarg/personal-management-system",
+        "url": "https://github.com/Volmarg/personal-management-system",
+        "stars": 4204,
+        "description": "Your web application for managing personal data.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "中：个人资料多模块组织，可作信息架构候选。",
+        "boundary": "广泛个人管理容易导致功能堆叠；仅元数据初筛，不照搬全部模块。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 6,
+        "name": "ananthakumaran/paisa",
+        "url": "https://github.com/ananthakumaran/paisa",
+        "stars": 3249,
+        "description": "Paisa – Personal Finance Manager. https://paisa.fyi demo: https://demo.paisa.fyi",
+        "license": "AGPL-3.0",
+        "licenseName": "GNU Affero General Public License v3.0",
+        "licenseUrl": "https://api.github.com/licenses/agpl-3.0",
+        "applicability": "高：基于Ledger双重记账，区分账户、交易和报表。",
+        "boundary": "借鉴口径一致性，不复制完整会计功能；个人情景模型不是审计账本。",
+        "reviewDepth": "README与官方说明",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 7,
+        "name": "TNT-Likely/BeeCount",
+        "url": "https://github.com/TNT-Likely/BeeCount",
+        "stars": 3047,
+        "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
+        "license": "NOASSERTION",
+        "licenseName": "Other",
+        "licenseUrl": null,
+        "applicability": "中：中文/跨端/本地优先记账候选。",
+        "boundary": "未深读代码和使用条款，GitHub许可证标识NOASSERTION；不复制代码或声称AI记账已验证。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 8,
+        "name": "moneymanagerex/moneymanagerex",
+        "url": "https://github.com/moneymanagerex/moneymanagerex",
+        "stars": 2300,
+        "description": "Money Manager Ex is an easy to use, money management application built with wxWidgets",
+        "license": "GPL-2.0",
+        "licenseName": "GNU General Public License v2.0",
+        "licenseUrl": "https://api.github.com/licenses/gpl-2.0",
+        "applicability": "中：成熟桌面个人收支与账户管理候选。",
+        "boundary": "桌面多平台架构与本次GitHub Pages不匹配；仅元数据初筛。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 9,
+        "name": "kevinschaich/mintable",
+        "url": "https://github.com/kevinschaich/mintable",
+        "stars": 1643,
+        "description": "🍃 Automate your personal finances – for free, with no ads, and no data collection.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "低至中：自动化财务数据整理候选。",
+        "boundary": "自动化数据接入涉及第三方权限与时效；本次不连接银行或账号。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 10,
+        "name": "Tanq16/ExpenseOwl",
+        "url": "https://github.com/Tanq16/ExpenseOwl",
+        "stars": 1535,
+        "description": "Extremely simple, self-hosted expense tracker with a beautiful UI.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "中：聚焦支出、减少认知负担的简洁功能定位。",
+        "boundary": "仅元数据初筛；未进行视觉或部署QA，不声称复用其界面。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 11,
+        "name": "RIP-Comm/sossoldi",
+        "url": "https://github.com/RIP-Comm/sossoldi",
+        "stars": 1416,
+        "description": "\"Sossoldi\" is a wealth management / personal finance / Net Worth tracking app, made with Flutter.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "中：个人财务与净资产分类候选。",
+        "boundary": "净资产不能替代可动用现金；Flutter实现不迁入静态站。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 12,
+        "name": "bex-co/beancount-io",
+        "url": "https://github.com/bex-co/beancount-io",
+        "stars": 1415,
+        "description": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "中：文本账本与双重记账的数据可追溯思路。",
+        "boundary": "不把AI代理描述当已验证能力；不移植其移动应用或账本服务。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 13,
+        "name": "whisper-money/whisper-money",
+        "url": "https://github.com/whisper-money/whisper-money",
+        "stars": 1159,
+        "description": "Understand your personal finances. Forget Excels, try Whisper Money.",
+        "license": "NOASSERTION",
+        "licenseName": "Other",
+        "licenseUrl": null,
+        "applicability": "中：以理解个人财务为核心的产品候选。",
+        "boundary": "仅元数据初筛；许可证NOASSERTION，未核验功能与数据处理行为。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 14,
+        "name": "range-of-motion/budget",
+        "url": "https://github.com/range-of-motion/budget",
+        "stars": 1070,
+        "description": "Get a grip on your finances.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "中：以预算为中心的单一任务定位候选。",
+        "boundary": "仅元数据初筛；不能凭简介推断其完整计算、隐私或易用性。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 15,
+        "name": "open-net-worth-ai/open-net-worth",
+        "url": "https://github.com/open-net-worth-ai/open-net-worth",
+        "stars": 1044,
+        "description": "Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades.",
+        "license": "AGPL-3.0",
+        "licenseName": "GNU Affero General Public License v3.0",
+        "licenseUrl": "https://api.github.com/licenses/agpl-3.0",
+        "applicability": "低：可用作资产/预算工具的边界对照。",
+        "boundary": "其交易代理定位不适用于本任务；不接入交易，不将AI建议写为可靠投资决策。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 16,
+        "name": "WINBIGFOX/TimeScribe",
+        "url": "https://github.com/WINBIGFOX/TimeScribe",
+        "stars": 950,
+        "description": "Modern & private time tracking for macOS & Windows. No cloud, no registration, no paywall. Just download and track your work hours 100% offline.",
+        "license": "GPL-3.0",
+        "licenseName": "GNU General Public License v3.0",
+        "licenseUrl": "https://api.github.com/licenses/gpl-3.0",
+        "applicability": "高：完整工时、项目时间与导出的记录方式，可支持单位时间价值比较。",
+        "boundary": "本次不安装或读取电脑活动；实际可持续时数仍需用户实测，计时不是生产率因果证据。",
+        "reviewDepth": "README与官方说明",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 17,
+        "name": "teelur/budget-board",
+        "url": "https://github.com/teelur/budget-board",
+        "stars": 912,
+        "description": "A simple app for tracking monthly spending and working towards financial goals.",
+        "license": "AGPL-3.0",
+        "licenseName": "GNU Affero General Public License v3.0",
+        "licenseUrl": "https://api.github.com/licenses/agpl-3.0",
+        "applicability": "中：月度支出与目标进度的清晰连接。",
+        "boundary": "仅元数据初筛；本次目标进度来自显式算式，不能借产品定位保证目标实现。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 18,
+        "name": "karanb192/itr-wala",
+        "url": "https://github.com/karanb192/itr-wala",
+        "stars": 895,
+        "description": "File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemini skill.",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "不适用：作为地域适用性排除样本保留。",
+        "boundary": "面向印度所得税申报，不用于中国个税、社保或薪资到手计算。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 19,
+        "name": "emilepetrone/financial_lessons",
+        "url": "https://github.com/emilepetrone/financial_lessons",
+        "stars": 731,
+        "description": "What financial info would I have wanted to know when I was 22 and jumping into tech?",
+        "license": null,
+        "licenseName": null,
+        "licenseUrl": null,
+        "applicability": "低：个人财务经验文本可作读者语言的候选。",
+        "boundary": "个人经验不是中国政策或个人收益依据；无许可证元数据，未深读，不搬运内容。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "rank": 20,
+        "name": "AIPMAndy/how-to-survive-unemployment",
+        "url": "https://github.com/AIPMAndy/how-to-survive-unemployment",
+        "stars": 644,
+        "description": "被裁员/失业后怎么办：中国打工人失业自救手册｜N+1/2N、失业金、医保社保、公积金、求职与现金流，附政策原文并标注核验日期｜China layoff survival handbook ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
+        "license": "MIT",
+        "licenseName": "MIT License",
+        "licenseUrl": "https://api.github.com/licenses/mit",
+        "applicability": "中：求职、失业与现金流的中文问题组织候选。",
+        "boundary": "第三方手册不是政策发布主体；具体法律/社保/补偿结论必须另核当地官方原文。",
+        "reviewDepth": "公开API元数据初筛",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "scopeBoundary": "以个人财务topic为可复查候选池，不代表职业规划、HMI或机器人领域完整排名；未带此topic、已归档或私人项目不会进入本榜。未自行补入Maybe等不在实际结果中的项目。",
+    "requestNotes": "均为无账号cookie/token的公开GET请求。首个等价查询返回403限流，调整参数排列后的同一查询返回200，成功原始响应与HTTP头保存于工作目录。后续Firefly readme API限流，改读官方仓库小写readme.md；不以限流推断项目不可用。"
+  },
+  "deepReads": [
+    {
+      "name": "Actual Budget",
+      "url": "https://github.com/actualbudget/actual",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/actualbudget/actual/master/README.md",
+        "https://actualbudget.org/docs/getting-started/envelope-budgeting/"
+      ],
+      "observed": "README说明本地优先和同步方式；官方信封预算文档将预算建立在当前拥有的钱上，并分配用途。",
+      "acceptance": [
+        "现金基线与未来工资/副业假设分开显示。",
+        "改变工资、支出或目标期限，月结余与目标缺口同步重算。",
+        "未知支出明确标为未列入，不能用默认0宣称成本齐全。"
+      ],
+      "boundary": "不安装Actual、不承诺银行同步或云备份；这是一套预算原则，不能验证收入预测或个人成功率。"
+    },
+    {
+      "name": "Firefly III",
+      "url": "https://github.com/firefly-iii/firefly-iii",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/firefly-iii/firefly-iii/main/readme.md"
+      ],
+      "observed": "README列出预算、类别与标签、周期交易、双重记账、目标储蓄、收支报告及自托管边界。",
+      "acceptance": [
+        "工资、营业额、经营贡献、生活结余、账户转账使用不同标签。",
+        "房贷月供作为现金支出只计一次；贷款余额/含息总付额不重复扣现金。",
+        "每个重要结果能展开输入、公式、时间口径和来源等级。"
+      ],
+      "boundary": "仅借鉴数据口径和层次，不移植其后端或代码；不将自托管等同本次站点私密或已具备银行级安全。"
+    },
+    {
+      "name": "Ghostfolio",
+      "url": "https://github.com/ghostfolio/ghostfolio",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/ghostfolio/ghostfolio/main/README.md"
+      ],
+      "observed": "README列出多账户、交易记录、不同时间窗口的组合表现、风险分析、导入导出与移动优先设计。",
+      "acceptance": [
+        "个人可动用现金、房产/资产估值和未实现收益分开。",
+        "每张图明确起止月份、单位和指标定义。",
+        "收益率默认不创造投资收入；假设调整不被写成真实实绩。"
+      ],
+      "boundary": "本任务不是投资组合软件，不引入实时行情或买卖建议；未运行其演示，不声称验证其风险计算。"
+    },
+    {
+      "name": "Paisa",
+      "url": "https://github.com/ananthakumaran/paisa",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/ananthakumaran/paisa/master/README.md",
+        "https://paisa.fyi"
+      ],
+      "observed": "README明确基于Ledger双重记账；官方文档提供账户、日志、预算、目标、储蓄与示例入口。",
+      "acceptance": [
+        "收入、费用、资产与负债保持清楚的口径映射。",
+        "当前状态、情景计算和已完成交易不混在同一实绩序列中。",
+        "导出的数据保留输入与版本，结果可以按同一输入复算。"
+      ],
+      "boundary": "只借鉴一致性与可追溯原则；不会将个人模拟器称为完整双重记账或财务审计系统。"
+    },
+    {
+      "name": "TimeScribe",
+      "url": "https://github.com/WINBIGFOX/TimeScribe",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/WINBIGFOX/TimeScribe/main/README.md"
+      ],
+      "observed": "README描述开始/暂停计时、按项目记录时间、小时费率、项目计费以及PDF/Excel/CSV导出，并强调本地保存。",
+      "acceptance": [
+        "工时输入区分主业、通勤、获客、交付、售后和恢复缓冲。",
+        "每小时净贡献使用完整占用时间；未实测时标假设。",
+        "副业销量受同一个可持续工时池限制，各路径最大产能不能相加。"
+      ],
+      "boundary": "不安装、不访问系统活动、不推断用户真实工时；计时只能记录行为，不能证明健康、效率提升或商业需求。"
+    }
+  ],
+  "resources": [
+    {
+      "id": "R01",
+      "title": "Apple Human Interface Guidelines",
+      "url": "https://developer.apple.com/design/human-interface-guidelines",
+      "category": "界面设计",
+      "kind": "官方设计规范",
+      "what": "用布局、字体、颜色、可访问性组织信息层级；本轮通过官方Markdown入口读取。",
+      "boundary": "适用于Apple平台设计指导；网站采用其清晰层级原则，不宣称Apple认证或完整复刻。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://developer.apple.com/design/human-interface-guidelines",
+        "resolvedUrl": "https://developer.apple.com/design/human-interface-guidelines",
+        "bytes": 17978,
+        "readableUrl": "https://developer.apple.com/design/human-interface-guidelines.md"
+      }
+    },
+    {
+      "id": "R02",
+      "title": "Apple MacBook Pro产品页",
+      "url": "https://www.apple.com/macbook-pro/",
+      "category": "界面设计",
+      "kind": "官方产品原页",
+      "what": "以明确章节、主标题与渐进展开组织复杂产品信息；用作长页面叙事参考。",
+      "boundary": "只参考页面组织，不搬运图片、品牌或硬件主张；本次HTTP读取未代替浏览器视觉验收。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://www.apple.com/macbook-pro/",
+        "resolvedUrl": "https://www.apple.com/macbook-pro/",
+        "bytes": 157801
+      }
+    },
+    {
+      "id": "R03",
+      "title": "Android for Cars：设计原则",
+      "url": "https://developer.android.com/design/ui/cars/guides/foundations/design-principles",
+      "category": "车载HMI",
+      "kind": "官方设计规范",
+      "what": "围绕驾驶优先、扫读、语音、可暂停与恢复任务组织场景检查。",
+      "boundary": "仅为Android车载应用指导，不代表所有车机法规、安全认证或本人量产资历。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://developer.android.com/design/ui/cars/guides/foundations/design-principles",
+        "resolvedUrl": "https://developer.android.com/design/ui/cars/guides/foundations/design-principles",
+        "bytes": 292964
+      }
+    },
+    {
+      "id": "R04",
+      "title": "NN/g：5 Steps to Creating a UX-Design Portfolio",
+      "url": "https://www.nngroup.com/articles/ux-design-portfolios/",
+      "category": "职业案例",
+      "kind": "原研究机构指南",
+      "what": "案例与目标岗位对齐，呈现问题、角色、过程和备选取舍；时间不足优先一两个有深度项目。",
+      "boundary": "通用UX作品集建议，不能替代个人项目原件、贡献与业务效果证据。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://www.nngroup.com/articles/ux-design-portfolios/",
+        "resolvedUrl": "https://www.nngroup.com/articles/ux-design-portfolios/",
+        "bytes": 211883
+      }
+    },
+    {
+      "id": "R05",
+      "title": "ROS 2：Topics官方文档源文件",
+      "url": "https://github.com/ros2/ros2_documentation/blob/rolling/source/ROS-Framework/interfaces/About-Topics.rst",
+      "category": "机器人交互",
+      "kind": "官方文档源文件",
+      "what": "理解连续传感数据、机器人状态、发布订阅、消息类型与单位语义，形成监控面板的数据边界。",
+      "boundary": "官方站返回反爬页，因此核对可读的官方仓库源文件；掌握概念不等于机器人控制或制造经验。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://raw.githubusercontent.com/ros2/ros2_documentation/rolling/source/ROS-Framework/interfaces/About-Topics.rst",
+        "resolvedUrl": "https://raw.githubusercontent.com/ros2/ros2_documentation/rolling/source/ROS-Framework/interfaces/About-Topics.rst",
+        "bytes": 3873
+      }
+    },
+    {
+      "id": "R06",
+      "title": "Foxglove Visualization",
+      "url": "https://docs.foxglove.dev/docs/visualization",
+      "category": "机器人交互",
+      "kind": "官方产品文档",
+      "what": "机器人数据可视化按数据连接、回放、布局和面板组织；可据此定义可复现的状态观察任务。",
+      "boundary": "产品文档是能力参考，不证明本人有现场接入或验证；本次不连接设备或上传录制数据。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://docs.foxglove.dev/docs/visualization",
+        "resolvedUrl": "https://docs.foxglove.dev/docs/visualization",
+        "bytes": 42504
+      }
+    },
+    {
+      "id": "R07",
+      "title": "n8n：Handle errors gracefully",
+      "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+      "category": "AI工作流",
+      "kind": "官方产品文档",
+      "what": "在工作流中定义失败路径、错误处理与可检查的运行状态。",
+      "boundary": "文档不是已接通流程；本次不运行外部集成，也不把重试当正确性保证。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://docs.n8n.io/flow-logic/error-handling/",
+        "resolvedUrl": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+        "bytes": 518699
+      }
+    },
+    {
+      "id": "R08",
+      "title": "n8n：Understand why to test",
+      "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test",
+      "category": "AI工作流",
+      "kind": "官方产品文档",
+      "what": "使用测试输入与明确期望评估AI工作流，并比较改动前后表现。",
+      "boundary": "不把小样本通过当稳定生产效果；调用成本、权限与真实使用需另测。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://docs.n8n.io/advanced-ai/evaluations/overview/",
+        "resolvedUrl": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test",
+        "bytes": 517488
+      }
+    },
+    {
+      "id": "R09",
+      "title": "The Scrum Guide",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "category": "产品与项目",
+      "kind": "方法原作者公开指南",
+      "what": "通过产品目标、待办、增量、透明与检视组织职责和验收。",
+      "boundary": "读过Scrum或整理看板不等于管理资历；不强制将个人生活套入完整团队仪式。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://scrumguides.org/scrum-guide.html",
+        "resolvedUrl": "https://scrumguides.org/scrum-guide.html",
+        "bytes": 34943
+      }
+    },
+    {
+      "id": "R10",
+      "title": "GOV.UK：How the discovery phase works",
+      "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works",
+      "category": "产品与项目",
+      "kind": "政府服务方法原文",
+      "what": "先理解用户问题、约束、现有路径和是否值得继续，再决定做什么。",
+      "boundary": "政府服务方法按个人项目缩小使用；不能替代真实客户访谈或交易需求。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works",
+        "resolvedUrl": "https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works",
+        "bytes": 91457
+      }
+    },
+    {
+      "id": "R11",
+      "title": "IHI：Model for Improvement",
+      "url": "https://www.ihi.org/library/model-for-improvement",
+      "category": "流程改进",
+      "kind": "方法发布机构原文",
+      "what": "明确目标、如何知道改善、要测试何种改变，再以PDSA小范围试验。",
+      "boundary": "主要来自质量改进语境；迁移的是实验结构，不把机构案例效果套到门店或企业。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://www.ihi.org/resources/how-improve-model-improvement",
+        "resolvedUrl": "https://www.ihi.org/library/model-for-improvement",
+        "bytes": 123261
+      }
+    },
+    {
+      "id": "R12",
+      "title": "Strategyzer：Validate Your Ideas with the Test Card",
+      "url": "https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card",
+      "category": "商业验证",
+      "kind": "方法原作者说明",
+      "what": "试验开始前写出假设、测试、度量和成功阈值；把继续/调整决定与观察结果连接。",
+      "boundary": "阈值是事前决策规则，不是市场成功率；不复制受保护卡片或要求购买课程。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card",
+        "resolvedUrl": "https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card",
+        "bytes": 114680
+      }
+    },
+    {
+      "id": "R13",
+      "title": "IES WWC：Organizing Instruction and Study to Improve Student Learning",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "category": "学习验证",
+      "kind": "政府研究实践指南",
+      "what": "用主动提取、测验和延迟判断检验学习；教程应让使用者独立完成任务并暴露薄弱项。",
+      "boundary": "研究主要面向学习与教学，不直接推出成人转岗或商业教程的效果大小。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+        "resolvedUrl": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+        "bytes": 61507
+      }
+    },
+    {
+      "id": "R14",
+      "title": "OpenAI：Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "category": "AI工作流",
+      "kind": "官方方法文档",
+      "what": "用任务相关的真实/边界/失败样本及明确标准评估，改动后复测。",
+      "boundary": "可以手工执行，不默认购买API；自动评分需校准，单次通过不代表可靠。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+        "resolvedUrl": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+        "bytes": 471350
+      }
+    },
+    {
+      "id": "R15",
+      "title": "W3C：How to Meet WCAG Quick Reference",
+      "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+      "category": "可访问性",
+      "kind": "标准发布机构指南",
+      "what": "核对对比度、键盘可用、焦点、表单标签、缩放与窄屏重排。",
+      "boundary": "本次选用可观察条目做QA，不因部分条目通过宣称完整WCAG合规认证。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已读取公开内容",
+        "httpStatus": 200,
+        "checkedUrl": "https://www.w3.org/WAI/WCAG22/quickref/",
+        "resolvedUrl": "https://www.w3.org/WAI/WCAG22/quickref/",
+        "bytes": 456994
+      }
+    },
+    {
+      "id": "R16",
+      "title": "n8n：AI与业务工作流",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "AI工作流",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "研究节点编排、人工审批、运行观察与代码扩展；把单流程做成可接手、有异常路径的企业试点。",
+      "boundary": "Sustainable Use License／n8n Enterprise License，属于fair-code，不能笼统视为任意商业分发许可。阅读不等于部署、付费集成或节省工时已成立。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/n8n-io/n8n",
+        "resolvedUrl": "https://github.com/n8n-io/n8n",
+        "readmeUrl": "https://raw.githubusercontent.com/n8n-io/n8n/master/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 3996,
+        "defaultBranch": "master",
+        "archived": false,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "Sustainable Use License + n8n Enterprise License",
+        "licenseSources": [
+          {
+            "url": "https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md",
+            "httpStatus": 200,
+            "error": null
+          },
+          {
+            "url": "https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE_EE.md",
+            "httpStatus": 200,
+            "error": null
+          }
+        ],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。"
+      }
+    },
+    {
+      "id": "R17",
+      "title": "Langflow：可视化AI流程",
+      "url": "https://github.com/langflow-ai/langflow",
+      "category": "AI工作流",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "研究可视化编排、逐步测试、流程JSON导出、API与MCP发布；先定义单一任务输入、检查点和验收样本。",
+      "boundary": "MIT；模型、托管与第三方服务可能另有成本。README的企业级能力是项目说明，本轮未运行或审计，也未接入私人数据。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/langflow-ai/langflow",
+        "resolvedUrl": "https://github.com/langflow-ai/langflow",
+        "readmeUrl": "https://raw.githubusercontent.com/langflow-ai/langflow/main/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 5615,
+        "defaultBranch": "main",
+        "archived": false,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "MIT",
+        "licenseSources": [
+          {
+            "url": "https://raw.githubusercontent.com/langflow-ai/langflow/main/LICENSE",
+            "httpStatus": 200,
+            "error": null
+          }
+        ],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。"
+      }
+    },
+    {
+      "id": "R18",
+      "title": "Prompt flow：评估方法与迁移边界",
+      "url": "https://github.com/microsoft/promptflow",
+      "category": "AI工作流",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "作为历史方法和迁移案例，研究流程DAG、追踪、批量评估与改动前后对照，而非只看演示能否运行。",
+      "boundary": "MIT，仓库尚未归档；但README已明确不推荐新开发，相关Foundry/AML Prompt flow将于2027-04-20退役，容器停止更新。新集成应先核支持替代方案。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/microsoft/promptflow",
+        "resolvedUrl": "https://github.com/microsoft/promptflow",
+        "readmeUrl": "https://raw.githubusercontent.com/microsoft/promptflow/main/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 11169,
+        "defaultBranch": "main",
+        "archived": false,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "MIT",
+        "licenseSources": [
+          {
+            "url": "https://raw.githubusercontent.com/microsoft/promptflow/main/LICENSE",
+            "httpStatus": 200,
+            "error": null
+          }
+        ],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。",
+        "supportBoundary": "README声明相关Azure服务2027-04-20退役；不推荐新开发；容器停止更新。"
+      }
+    },
+    {
+      "id": "R19",
+      "title": "Foxglove Studio：归档的机器人可视化入口",
+      "url": "https://github.com/foxglove/studio",
+      "category": "机器人交互",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "此归档仓库的README保留Foxglove产品、下载和当前文档入口；可与资源库中的官方可视化文档配合研究状态观察与回放。",
+      "boundary": "已于2024-07-18归档；当前根目录未见可核许可证文件，不把旧仓库当持续维护的开源Studio实现。需要当前功能时转到官方文档并另核许可。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/foxglove/studio",
+        "resolvedUrl": "https://github.com/foxglove/studio",
+        "readmeUrl": "https://raw.githubusercontent.com/foxglove/studio/main/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 1853,
+        "defaultBranch": "main",
+        "archived": true,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "未取得：当前仓库根目录未见许可证入口",
+        "licenseSources": [],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。",
+        "archivedAt": "2024-07-18"
+      }
+    },
+    {
+      "id": "R20",
+      "title": "Open-RMF Web：多机器人Web交互",
+      "url": "https://github.com/open-rmf/rmf-web",
+      "category": "机器人交互",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "研究Open-RMF部署的Web界面、API服务器与客户端、仪表板框架；以角色、任务、设备状态及故障定位建立交互验收。",
+      "boundary": "Apache-2.0；依赖匹配的ROS/Open-RMF环境。仿真、Web界面与设备控制工程分开；读懂示例不等于真实现场采用或安全验证。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/open-rmf/rmf-web",
+        "resolvedUrl": "https://github.com/open-rmf/rmf-web",
+        "readmeUrl": "https://raw.githubusercontent.com/open-rmf/rmf-web/main/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 8763,
+        "defaultBranch": "main",
+        "archived": false,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "Apache-2.0",
+        "licenseSources": [
+          {
+            "url": "https://raw.githubusercontent.com/open-rmf/rmf-web/main/LICENSE.md",
+            "httpStatus": 200,
+            "error": null
+          }
+        ],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。"
+      }
+    },
+    {
+      "id": "R21",
+      "title": "ERPNext：中小企业与制造流程",
+      "url": "https://github.com/frappe/erpnext",
+      "category": "中小企业流程",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "默认develop分支README覆盖财务、订单、库存、制造、资产与项目；先选一条真实流程观察基线、权限、交接和异常。",
+      "boundary": "GPL-3.0；公开默认分支是develop，不把开发分支说明等同稳定部署承诺。全套ERP不能代替需求验证，迁移、培训和维护均需算成本。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/frappe/erpnext",
+        "resolvedUrl": "https://github.com/frappe/erpnext",
+        "readmeUrl": "https://raw.githubusercontent.com/frappe/erpnext/develop/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 7442,
+        "defaultBranch": "develop",
+        "archived": false,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "GPL-3.0",
+        "licenseSources": [
+          {
+            "url": "https://raw.githubusercontent.com/frappe/erpnext/develop/license.txt",
+            "httpStatus": 200,
+            "error": null
+          }
+        ],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。"
+      }
+    },
+    {
+      "id": "R22",
+      "title": "Reactive Resume：简历与求职记录",
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "category": "求职与案例",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "研究结构化简历、版本、导入导出、岗位申请记录与逐条修改检查；把个人贡献和目标岗位要求对应起来。",
+      "boundary": "MIT；旧地址已转到reactive-resume/reactive-resume。本轮只读公开说明；格式、ATS检查或AI改写不能证明资历、招聘通过或录用，私人简历不自动上传。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/AmruthPillai/Reactive-Resume",
+        "resolvedUrl": "https://github.com/reactive-resume/reactive-resume",
+        "readmeUrl": "https://raw.githubusercontent.com/AmruthPillai/Reactive-Resume/main/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 23998,
+        "defaultBranch": "main",
+        "archived": false,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "MIT",
+        "licenseSources": [
+          {
+            "url": "https://raw.githubusercontent.com/reactive-resume/reactive-resume/main/LICENSE",
+            "httpStatus": 200,
+            "error": null
+          }
+        ],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。"
+      }
+    },
+    {
+      "id": "R23",
+      "title": "Plane：项目与交付治理",
+      "url": "https://github.com/makeplane/plane",
+      "category": "产品与项目",
+      "kind": "相关GitHub项目（非榜单）",
+      "what": "默认preview分支README描述工作项、周期、模块、视图与文档；可据此组织负责人、依赖、变更、验收和未完成义务。",
+      "boundary": "AGPL-3.0；默认preview分支与实际稳定发行需区分，云端及商业功能条件另核。任务看板、自动报表与AI文档不等于项目成功或管理成效。",
+      "checkedAt": "2026-12-13",
+      "verification": {
+        "status": "已核公开仓库页、README与许可证可读性；未安装或运行",
+        "httpStatus": 200,
+        "requestedUrl": "https://github.com/makeplane/plane",
+        "resolvedUrl": "https://github.com/makeplane/plane",
+        "readmeUrl": "https://raw.githubusercontent.com/makeplane/plane/preview/README.md",
+        "readmeHttpStatus": 200,
+        "readmeBytes": 7740,
+        "defaultBranch": "preview",
+        "archived": false,
+        "archiveSource": "GitHub公开页面内嵌isArchived字段及归档横幅",
+        "license": "AGPL-3.0",
+        "licenseSources": [
+          {
+            "url": "https://raw.githubusercontent.com/makeplane/plane/preview/LICENSE.txt",
+            "httpStatus": 200,
+            "error": null
+          }
+        ],
+        "apiHttpStatus": 403,
+        "apiBoundary": "无认证公开API返回403限流，改用GitHub公开页面；未用cookie或token。"
+      }
+    }
+  ]
+}
